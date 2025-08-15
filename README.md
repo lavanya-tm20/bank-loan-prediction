@@ -1,0 +1,1 @@
+Built a machine learning model to predict loan defaults using customer demographic and financial data. Preprocessed data with missing value handling and categorical encoding, applied Random Forest classifier, and evaluated performance using accuracy, ROC-AUC, and confusion matrix. Conducted feature importance analysis to identify top factors influencing default.
